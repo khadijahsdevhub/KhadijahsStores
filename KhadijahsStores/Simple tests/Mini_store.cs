@@ -114,4 +114,10 @@ namespace KhadijahsStores.Simple_tests
             Console.WriteLine("---------------\n");
         }
     }
+
+    public interface IDiscount
+    {
+        decimal ApplyDiscount(decimal price);
+    }
+
 }
